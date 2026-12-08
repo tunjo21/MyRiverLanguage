@@ -1,0 +1,24 @@
+river north = 100;
+river south = 50;
+
+catchment north 5;
+rainfall north 20 for 3;
+
+dam smart_dam {
+    from north;
+    to south;
+    capacity 500;
+    max_release 100;
+
+    when level > 100 {
+        release 1.0;
+    }
+
+    when inflow > 50 {
+        release 0.5;
+    }
+
+    default {
+        release 0.25;
+    }
+}

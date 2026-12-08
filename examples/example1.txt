@@ -1,0 +1,6 @@
+river north = 100;
+river south = 150;
+
+river main {
+    add north + south;
+}

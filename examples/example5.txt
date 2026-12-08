@@ -1,0 +1,7 @@
+river main = 100;
+river blue = 0;
+
+split main {
+    blue 50%;
+    unknown 50%;
+}

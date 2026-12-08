@@ -1,0 +1,3 @@
+river north = 100;
+catchment north 5;
+rainfall north 20 for 3;
