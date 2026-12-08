@@ -1,8 +1,8 @@
-# COMP3000 - River Language
+# River Language
 
 ## Overview
 
-This project implements a parser for a custom river/water-flow modelling language developed for COMP3000 Assignment 1.
+This project implements a parser for a custom river/water-flow modelling language.
 
 The program scans source code written in the river language, parses it into an Abstract Syntax Tree (AST), and prints the resulting AST.
 
